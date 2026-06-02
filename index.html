@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rupos Mahmud</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(270deg, #1e3c72, #2a5298, #00c6ff);
+    background-size: 600% 600%;
+    animation: bgMove 10s ease infinite;
+    color: white;
+    text-align: center;
+}
+
+@keyframes bgMove {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+header {
+    padding: 40px 20px;
+}
+
+h1 {
+    font-size: 38px;
+}
+
+.typing {
+    font-size: 18px;
+    border-right: 2px solid white;
+    width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    animation: typing 4s steps(30, end) forwards, blink 0.7s infinite;
+}
+
+@keyframes typing {
+    from { width: 0 }
+    to { width: 260px }
+}
+
+@keyframes blink {
+    50% { border-color: transparent }
+}
+
+.card {
+    background: rgba(255,255,255,0.1);
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 400px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    padding: 8px;
+}
+
+.social a {
+    display: block;
+    margin: 8px;
+    padding: 10px;
+    border-radius: 25px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.fb {
+    background: #1877f2;
+}
+
+.insta {
+    background: linear-gradient(45deg,#feda75,#d62976,#962fbf);
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #00ffd5;
+    color: black;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Hi, I'm Rupos 👋</h1>
+
+<div class="typing">💻 Web Developer | Dream Big | Hustler</div>
+
+</header>
+
+<div class="card">
+<h2>About Me</h2>
+<p>I am learning web development and building awesome websites.</p>
+</div>
+
+<div class="card">
+<h2>My Projects</h2>
+<ul>
+<li>🌐 Landing Page</li>
+<li>🔐 Login Form</li>
+<li>💼 Portfolio Website</li>
+<li>🚀 My First Website</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Contact</h2>
+
+<p>Email: ruposhmahmudkuasha@email.com</p>
+
+<div class="social">
+<a href="#" class="fb">📘 Facebook (Rupos Mahmud Kuasha)</a>
+<a href="#" class="insta">📷 Instagram (Rupos Mahmud)</a>
+</div>
+
+<a href="mailto:ruposhmahmudkuasha@email.com" class="btn">Hire Me</a>
+
+</div>
+
+</body>
+</html>
